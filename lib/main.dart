@@ -12,7 +12,10 @@ class MAFitApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'MA Fit',
+      title: 'MA Fit - Your Mental Health Companion',
+      builder: (context, child) {
+        return child!;
+      },
       theme: ThemeData(
         useMaterial3: true,
         primarySwatch: Colors.pink,

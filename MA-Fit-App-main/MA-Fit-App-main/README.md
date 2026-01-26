@@ -1,0 +1,1 @@
+to start flutter type "flutter run" in terminal.

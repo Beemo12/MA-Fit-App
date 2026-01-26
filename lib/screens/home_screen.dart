@@ -153,7 +153,7 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Welcome Back! 👋', style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Color(0xFFF500DD))),
+                Text('Welcome Back! ', style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Color(0xFFF500DD))),
                 SizedBox(height: 8),
                 Text('Let\'s focus on your mental health today', style: TextStyle(fontSize: 14, color: Colors.grey.shade600))
               ],
@@ -335,12 +335,14 @@ class _CheckInSheet extends StatefulWidget {
   final List<int> initial;
   final Function(List<int>) onSave;
   _CheckInSheet(this.initial, this.onSave);
+  
   @override
   State<_CheckInSheet> createState() => _CheckInSheetState();
 }
 
 class _CheckInSheetState extends State<_CheckInSheet> {
   late List<int> temp;
+  
   @override
   void initState() {
     super.initState();

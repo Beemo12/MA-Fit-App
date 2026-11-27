@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # Don't rewrite if it's a real file
+  RewriteCond %{REQUEST_FILENAME} !-f
+  # Don't rewrite if it's a real directory
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  # Rewrite everything to index.html for Flutter routing
+  RewriteRule ^ index.html [QSA,L]
+</IfModule>
+
+# Mime types
+AddType application/javascript js
+AddType application/wasm wasm
+AddType application/octet-stream wasm

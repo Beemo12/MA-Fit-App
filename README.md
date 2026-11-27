@@ -2,8 +2,6 @@
 
 A Flutter prototype of a wellbeing app for students, made as a school project. Students tick off daily challenges, rate themselves on eight pillars of wellbeing in a weekly check-in, and can quickly find mental-health help.
 
-<!-- Add screenshots: drag images into this file on GitHub -->
-
 ## Features
 
 - Demo login with two roles: student and admin
